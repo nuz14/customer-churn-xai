@@ -122,5 +122,4 @@ def home():
         probability=round(prob[1]*100, 2),
         g1=graph1, g2=graph2, g3=graph3, g4=graph4
     )
-"""
 
